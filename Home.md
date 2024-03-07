@@ -2,7 +2,7 @@
 
 ## Jahni Anderson Wiki
 
-This is a place to find short form information about Jahni the programmer. As my skills and experience grows I will continue to update this Wiki.
+This is a place to find short form information about Jahni the developer. As my skills and experience grows I will continue to update this Wiki.
 
 ## TOC
 1. Home
