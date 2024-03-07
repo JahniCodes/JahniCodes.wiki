@@ -2,6 +2,11 @@
 
 ## Jahni Anderson Wiki
 
-a place to find short form information about Jahni the programmer
+This is a place to find short form information about Jahni the programmer
 
-contributions - to see my contributions please visit -> [JahniCodes](https://github.com/JahniCodes/)
+Contributions & Credits? To see my credits & contributions please visit -> [JahniCodes](https://github.com/JahniCodes/)
+
+Licenses? Generally the license used will be [MIT](https://github.com/git/git-scm.com/blob/main/MIT-LICENSE.txt) unless stated otherwise within each individual repo
+
+
+
